@@ -1,0 +1,6 @@
+{
+  "name": "Citizen Voice Platform",
+  "description": "A multilingual citizen voice platform that translates voice and text complaints, traces geolocation, maps community hotspots, and ranks development priorities using public datasets.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
